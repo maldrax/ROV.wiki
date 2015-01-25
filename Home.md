@@ -1,3 +1,3 @@
 Bem vindo ao ROV wiki!
 
-Essa é awiki pro projeto ROV.
+Essa é a wiki pro projeto ROV.
